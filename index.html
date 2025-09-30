@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario som - Lady Gaga</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <footer>
+        <img src="fotos/lady.png" alt="logo">
+    </footer>
+    <main class="quiz-section">
+        <h1>Quiz</h1>
+
+        <form id="quiz-form">
+          <section class="questoes">
+            <h2>1.Qual é a música mais ouvida da Lady Gaga no Spotify?</h2>
+            <label>
+                <input type="radio" name="q1" value="A" onclick="desabilitarOptions('q1'), playSound()">
+                A) Poker Face
+            </label><br>
+            <label>
+                <input type="radio" name="q1" value="B" onclick="desabilitarOptions('q1'), playSound()">
+                B) Abracadabra
+            </label><br>
+            <label>
+                <input type="radio" name="q1" value="C" onclick="desabilitarOptions('q1'), playSound()">
+                C) Die With A Smile
+            </label><br>
+            <label>
+                <input type="radio" name="q1" value="D" onclick="desabilitarOptions('q1'), playSound()">
+                D) Just Dance
+            </label><br>
+            <label>
+                <input type="radio" name="q1" value="E" onclick="desabilitarOptions('q1'), playSound()">
+                E) Shallow
+            </label><br>
+          </section>
+          
+          <section class="questoes">
+            <h2>2.Qual álbum trouxe a parceria com Ariana Grande?</h2>
+            <label>
+                <input type="radio" name="q2" value="A" onclick="desabilitarOptions('q2'), playSound()">
+                A) MAYHEM
+            </label><br>
+            <label>
+                <input type="radio" name="q2" value="B" onclick="desabilitarOptions('q2'), playSound()">
+                B) Dawn Of Chromatica
+            </label><br>
+            <label>
+                <input type="radio" name="q2" value="C" onclick="desabilitarOptions('q2'), playSound()">
+                C) Born This Way
+            </label><br>
+            <label>
+                <input type="radio" name="q2" value="D" onclick="desabilitarOptions('q2'), playSound()">
+                D) The Fame Monster
+            </label><br>
+            <label>
+                <input type="radio" name="q2" value="E" onclick="desabilitarOptions('q2'), playSound()">
+                E) Die With A Smile
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>3.No clipe de Telephone, quem aparece junto com Lady Gaga?</h2>
+            <label>
+                <input type="radio" name="q3" value="A" onclick="desabilitarOptions('q3'), playSound()">
+                A) Beyoncé
+            </label><br>
+            <label>
+                <input type="radio" name="q3" value="B" onclick="desabilitarOptions('q3'), playSound()">
+                B) Justin Bieber
+            </label><br>
+            <label>
+                <input type="radio" name="q3" value="C" onclick="desabilitarOptions('q3'), playSound()">
+                C) Shakira
+            </label><br>
+            <label>
+                <input type="radio" name="q3" value="D" onclick="desabilitarOptions('q3'), playSound()">
+                D) Riahnna
+            </label><br>
+            <label>
+                <input type="radio" name="q3" value="E" onclick="desabilitarOptions('q3'), playSound()">
+                E) Harry Style
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>4.Qual música da Gaga ganhou o Oscar de Melhor Canção Original?</h2>
+            <label>
+                <input type="radio" name="q4" value="A" onclick="desabilitarOptions('q4'), playSound()">
+                A) Shallow
+            </label><br>
+            <label>
+                <input type="radio" name="q4" value="B" onclick="desabilitarOptions('q4'), playSound()">
+                B) Judas
+            </label><br>
+            <label>
+                <input type="radio" name="q4" value="C" onclick="desabilitarOptions('q4'), playSound()">
+                C) Bad Romance
+            </label><br>
+            <label>
+                <input type="radio" name="q4" value="D" onclick="desabilitarOptions('q4'), playSound()">
+                D) Paparazzi
+            </label><br>
+            <label>
+                <input type="radio" name="q4" value="E" onclick="desabilitarOptions('q4'), playSound()">
+                E) Just Dance 
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>5.Em que álbum está a música Bad Romance?</h2>
+            <label>
+                <input type="radio" name="q5" value="A" onclick="desabilitarOptions('q5'), playSound()">
+                A) The Fame
+            </label><br>
+            <label>
+                <input type="radio" name="q5" value="B" onclick="desabilitarOptions('q5'), playSound()">
+                B) Joanne
+            </label><br>
+            <label>
+                <input type="radio" name="q5" value="C" onclick="desabilitarOptions('q5'), playSound()">
+                C) Chromatica
+            </label><br>
+            <label>
+                <input type="radio" name="q5" value="D" onclick="desabilitarOptions('q5'), playSound()">
+                D) Artpop
+            </label><br>
+            <label>
+                <input type="radio" name="q5" value="E" onclick="desabilitarOptions('q5'), playSound()">
+                E) The Fame Monster
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>6. Qual animal representa os fãs da Lady Gaga?</h2>
+            <label>
+                <input type="radio" name="q6" value="A" onclick="desabilitarOptions('q6'), playSound()">
+                A) Cats
+            </label><br>
+            <label>
+                <input type="radio" name="q6" value="B" onclick="desabilitarOptions('q6'), playSound()">
+                B) Little Monsters
+            </label><br>
+            <label>
+                <input type="radio" name="q6" value="C" onclick="desabilitarOptions('q6'), playSound()">
+                C) Wolves
+            </label><br>
+            <label>
+                <input type="radio" name="q6" value="D" onclick="desabilitarOptions('q6'), playSound()">
+                D) Lions
+            </label><br>
+            <label>
+                <input type="radio" name="q6" value="E" onclick="desabilitarOptions('q6'), playSound()">
+                E) Tigers
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>7. Em qual premiação Lady Gaga apareceu com o icônico vestido de carne?</h2>
+            <label>
+                <input type="radio" name="q7" value="A" onclick="desabilitarOptions('q7'), playSound()">
+                A) Poker Face
+            </label><br>
+            <label>
+                <input type="radio" name="q7" value="B" onclick="desabilitarOptions('q7'), playSound()">
+                B) Bad Romance
+            </label><br>
+            <label>
+                <input type="radio" name="q7" value="C" onclick="desabilitarOptions('q7'), playSound()">
+                C) Telephone
+            </label><br>
+            <label>
+                <input type="radio" name="q7" value="D" onclick="desabilitarOptions('q7'), playSound()">
+                D) Judas
+            </label><br>
+            <label>
+                <input type="radio" name="q7" value="E" onclick="desabilitarOptions('q7'), playSound()">
+                E) Meat Dress
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>8. Qual é o nome verdadeiro da Lady Gaga?</h2>
+            <label>
+                <input type="radio" name="q8" value="A" onclick="desabilitarOptions('q8'), playSound()">
+                A) Stefani Joanne Angelina Germanotta
+            </label><br>
+            <label>
+                <input type="radio" name="q8" value="B" onclick="desabilitarOptions('q8'), playSound()">
+                B) Lady Stefani Gaga
+            </label><br>
+            <label>
+                <input type="radio" name="q8" value="C" onclick="desabilitarOptions('q8'), playSound()">
+                C) Joanne Germanotta
+            </label><br>
+            <label>
+                <input type="radio" name="q8" value="D" onclick="desabilitarOptions('q8'), playSound()">
+                D) Stefani Gaga
+            </label><br>
+            <label>
+                <input type="radio" name="q8" value="E" onclick="desabilitarOptions('q8'), playSound()">
+                E) Angelina Germanotta
+            </label><br>
+          </section>
+
+          <section class="questoes">
+            <h2>9. Qual dessas músicas NÃO é da Lady Gaga?</h2>
+            <label>
+                <input type="radio" name="q9" value="A" onclick="desabilitarOptions('q9'), playSound()">
+                A) Applause
+            </label><br>
+            <label>
+                <input type="radio" name="q9" value="B" onclick="desabilitarOptions('q9'), playSound()">
+                B) Born This Way
+            </label><br>
+            <label>
+                <input type="radio" name="q9" value="C" onclick="desabilitarOptions('q9'), playSound()">
+                C) Toxic
+            </label><br>
+            <label>
+                <input type="radio" name="q9" value="D" onclick="desabilitarOptions('q9'), playSound()">
+                D) Alejandro
+            </label><br>
+            <label>
+                <input type="radio" name="q9" value="E" onclick="desabilitarOptions('q9'), playSound()">
+                E) Stupid Love
+            </label><br>
+          </section> 
+
+          <section class="questoes">
+            <h2>10. Qual foi o primeiro grande hit da Lady Gaga?</h2>
+            <label>
+                <input type="radio" name="q10" value="A" onclick="desabilitarOptions('q10'), playSound()">
+                A) Bad Romance
+            </label><br>
+            <label>
+                <input type="radio" name="q10" value="B" onclick="desabilitarOptions('q10'), playSound()">
+                B) Just Dance
+            </label><br>
+            <label>
+                <input type="radio" name="q10" value="C" onclick="desabilitarOptions('q10'), playSound()">
+                C) Poker Face
+            </label><br>
+            <label>
+                <input type="radio" name="q10" value="D" onclick="desabilitarOptions('q10'), playSound()">
+                D) Born This Way
+            </label><br>
+            <label>
+                <input type="radio" name="q10" value="E" onclick="desabilitarOptions('q10'), playSound()">
+                E) Alejandro
+            </label><br>
+          </section>
+
+ <button type="button" id="submitQuizid" onclick="submitQuiz()">
+                Enviar Respostas
+         </button> 
+            <button type="button" id="resetButton" onclick="resetQuiz()" disabled>
+                Responder Novamente
+            </button>
+        </form>
+
+        <audio src="som/corretoo.mp3" id="venceuSom"></audio>
+        <audio src="som/perdeuu.mp3" id="perdeuSom"></audio>
+        <audio src="som/seleciona.mp3" id="selecionarSom"></audio>
+        <audio src="som/acerto03.mp3" id="acerto0a3"></audio>
+        <audio src="som/acerto35.mp3" id="acerto3a5"></audio>
+        <audio src="som/acerto59.mp3" id="acerto5a9"></audio>
+
+        <section id="resultado"></section>
+
+
+    </main>
+    
+</body>
+</html>
